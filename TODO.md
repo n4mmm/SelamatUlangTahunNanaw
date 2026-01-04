@@ -1,0 +1,6 @@
+- Rename index1.html to index.html for default web page loading
+- Update index.html for responsiveness: make images responsive, center layout using flexbox
+- Fix image paths in index.html to ensure no 404 errors on local hosting
+- Check and adjust flower.html for centering and responsiveness if needed
+- Verify all file paths in flower.html, main.js, and CSS are correct
+- Test the changes locally to ensure no 404 errors
